@@ -1,65 +1,112 @@
 import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+  
+      <div className="min-h-screen flex flex-col bg-[#F5F5F5]">
+      
+      {/* navbar */}
+      <header className="flex items-center justify-between px-8 py-5 border-b-2 border-gray-200 bg-white">
+        
+        {/* logo sistech*/}
+        <div className="text-xl font-bold text-pink-400 tracking-wide uppercase">
+          SISTECH CAFE
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* navigasi */}
+        <div className="flex items-center gap-8">
+          
+          {/* teks */}
+          <nav className="flex gap-6 text-sm font-semibold text-gray-800">
+            <a href="#" className="hover:text-pink-400 cursor-pointer">Menu</a>
+            <a href="#" className="hover:text-pink-400 cursor-pointer">About Us</a>
+            <a href="#" className="hover:text-pink-400 cursor-pointer">Promo</a>
+          </nav>
+          
+          {/* tombol login */}
+          <button className="bg-pink-400 hover:bg-pink-500 text-white px-6 py-2 rounded-md font-medium transition-all">
+            Login
+          </button>
+
         </div>
-      </main>
-    </div>
+
+      </header>
+
+      {/* KONTEN */}
+     <main className="flex-grow flex flex-col items-center justify-center p-8 text-center">
+        
+        {/* headline */}
+        <section className="min-h-screen flex flex-col items-center justify-center w-full bg-[#F5F5F5] p-8 text-center">
+        <h1 className="text-5xl md:text-6xl font-bold text-pink-400 mb-2 uppercase tracking-wide">
+          SISTECH CAFE
+        </h1>
+
+        {/* sub headline */}
+        <p className="text-gray-600 font-medium mb-8 text-lg md:text-xl">
+          Local Coffee brewed by Extraordinary Women in Indonesia
+        </p>
+        
+        {/* see our menu */}
+        <button className="bg-pink-400 hover:bg-pink-500 text-white px-8 py-3 rounded-md transition-all">
+          See our Menu
+        </button>
+        </section>
+
+        <section className="min-h-screen flex flex-col items-center justify-center w-full bg-[#F5F5F5] p-8 text-center">
+            <h1 className="text-5xl md:text-6xl font-bold text-pink-400 mb-2 uppercase tracking-wide">
+          About Us
+          
+        </h1>
+        </section>
+
+        <section className="min-h-screen flex flex-col items-center justify-center w-full bg-[#F5F5F5] p-8 text-center">
+            <h1 className="text-5xl md:text-6xl font-bold text-pink-400 mb-2 uppercase tracking-wide">
+          Menu Page
+          
+        </h1>
+        </section>
+
+        <section className="min-h-screen flex flex-col items-center justify-center w-full bg-[#F5F5F5] p-8 text-center">
+            <h1 className="text-5xl md:text-6xl font-bold text-pink-400 mb-2 uppercase tracking-wide">
+          Promo
+          
+        </h1>
+        </section>
+    </main>
+
+      {/*FOOTER*/}
+        <footer className="bg-pink-400 text-white py-10 flex flex-col items-center justify-center">
+        <div className="flex gap-3 mb-4">
+          
+          {/* ikon ig x wa */}
+          <Image 
+           src="/ig.png" 
+            alt="Ikon Custom" 
+            width={36} 
+            height={36} 
+            className="cursor-pointer hover:opacity-80 transition-opacity object-contain"/>
+
+          <Image 
+           src="/x.png" 
+            alt="Ikon Custom" 
+            width={36} 
+            height={36} 
+            className="cursor-pointer hover:opacity-80 transition-opacity object-contain"/>
+
+            <Image 
+           src="/wa.png" 
+            alt="Ikon Custom" 
+            width={36} 
+            height={36} 
+            className="cursor-pointer hover:opacity-80 transition-opacity object-contain"/>
+
+        </div>
+
+        {/* Footer */}
+        <p className="text-sm tracking-wide">
+          Made with Love by Revana
+        </p>
+
+      </footer>
+</div>
   );
-}
+} 
